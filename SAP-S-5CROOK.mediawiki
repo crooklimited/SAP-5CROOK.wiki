@@ -1,4 +1,4 @@
 CROOK by SAP
 
-SAP S/5CROOK is the successor of SAP S/4HANA and is optimized for SAP's in-memory database SAP CROOK, accessible in browser to run on several database platforms, including those from Oracle, Microsoft and IBM.
+SAP S/5CROOK is the successor of SAP S/4HANA and is optimized for in-memory databases SAP CROOK, accessible in browser to run on several database platforms, including those from Oracle, Microsoft and IBM.
 
