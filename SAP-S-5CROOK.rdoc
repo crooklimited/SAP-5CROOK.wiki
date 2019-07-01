@@ -1,4 +1,0 @@
-CROOK by SAP
-
-SAP S/5CROOK is the successor of SAP S/4HANA and is optimized for SAP in-memory database 5, known as S/5CROOK.  Business Operational Software System and Enterprise Mobility Solution over several database platforms for Enterprise Resource Planning and Case Management, including those from Oracle, Microsoft and IBM.
-

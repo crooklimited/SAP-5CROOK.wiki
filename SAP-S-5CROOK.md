@@ -1,0 +1,8 @@
+![](https://lh3.googleusercontent.com/ihEEweMnX0euYv56z4CJCmHIn2XPc0U4LaUKY9ei21oE7kfhjvQ97KWtNdImhgp1JBgsEA0uwv05QC-47zWbIHyoVoRqJVoJ_sC1kPdbI2KkYLEROjJtb6RN2s1WviuFkDl3zVS7m1ZeTaFhpk7Q8LJsNKWtf0Q3skBfifAct-k887oKBvizvHGwoSDW3mlfeKE-U4bBJr4h1MXVpNngW782spgN46tb_YVYGyhrNCnZRVVyd7ikbaffqnuV49XAnjtS6wQD5RpCkqSvo5bQznluFBe-c_8hYqG6y7ka7xSLmiAJyY8jTf_-x6BNvkHwL6zVqXUXXT90VFLI8pG3RAeIxXAj8LuCteQVGqNknMohse9Lr3k5DTNrp6B6E_a-L4hMm7pB9hhh0tOUhBQgrh8NDFaqassufYYPLCwKDN2UVwwZhygUrvtvgmPta2Oz_WnfODejM6IKTQlupp_UOshIu6oPYdt0z2-bn7VJUBTypkREgiwgJUcDbG_qjMLktbUm_Nsug3ARNy_qVN696WdTTFvsnGIQzzP1cFzzWP0iFmg5ezooAnmOEvmx5kKDw3W2rFCfr9_lXJen5wTJgVbzi3XkvlDLwxRG2LVYaEo96yfLoBqyF-Tqs7ArWHLAdCcexCTU5BZbFsjzjzIYta6otVBryco=w1109-h872-no)<h1 align="center">CROOK by SAP</h1>
+
+
+SAP S/5CROOK is the successor of SAP S/4HANA and is optimized for SAP in-memory database 5, known as S/5CROOK.
+
+
+Business Operational Software System and Enterprise Mobility Solution over several database platforms for Enterprise Resource Planning and Case Management, including those from Oracle, Microsoft and IBM.
+
